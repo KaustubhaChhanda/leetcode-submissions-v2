@@ -1,30 +1,33 @@
 class Solution {
     public int findUnsortedSubarray(int[] nums) {
         int n = nums.length;
-        int[] dup = new int[n];
+        
+        int end = -1;
+        int start = -1;
+
+        int max = Integer.MIN_VALUE;
+        int min = Integer.MAX_VALUE;
 
         for (int i = 0; i < n; i++) {
-            dup[i] = nums[i];
+            if (nums[i] < max) {
+                end = i;
+            } else {
+                max = nums[i];
+            }
         }
 
-        Arrays.sort(dup);
-
-        int left = 0;
-
-        while (left < n && dup[left] == nums[left]) {
-            left++;
-        }
-
-        if (left == n) {
+        if (end == -1) {
             return 0;
         }
 
-        int right = n - 1;
-
-        while (right >= 0 && dup[right] == nums[right]) {
-            right--;
+        for (int i = n - 1; i >= 0; i--) {
+            if (nums[i] > min) {
+                start = i;
+            } else {
+                min = nums[i];
+            }
         }
 
-        return right - left + 1;
+        return end - start + 1;
     }
 }
