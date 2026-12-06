@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0068-text-justification](https://github.com/KaustubhaChhanda/submissions/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/KaustubhaChhanda/submissions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/KaustubhaChhanda/submissions/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/KaustubhaChhanda/submissions/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/KaustubhaChhanda/submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/KaustubhaChhanda/submissions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/KaustubhaChhanda/submissions/tree/master/0084-largest-rectangle-in-histogram) |
@@ -308,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/KaustubhaChhanda/submissions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/KaustubhaChhanda/submissions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/KaustubhaChhanda/submissions/tree/master/0137-single-number-ii) |
 | [0190-reverse-bits](https://github.com/KaustubhaChhanda/submissions/tree/master/0190-reverse-bits) |
@@ -913,6 +915,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/KaustubhaChhanda/submissions/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/KaustubhaChhanda/submissions/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/KaustubhaChhanda/submissions/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/KaustubhaChhanda/submissions/tree/master/0257-binary-tree-paths) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/KaustubhaChhanda/submissions/tree/master/1863-sum-of-all-subset-xor-totals) |
