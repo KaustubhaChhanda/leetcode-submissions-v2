@@ -2,8 +2,6 @@ class Solution {
     Set<List<Integer>> set;
 
     public List<List<Integer>> combinationSum(int[] candidates, int target) {
-        Arrays.sort(candidates);
-        
         set = new HashSet<>();
 
         getCombinations(candidates, 0, 0, target, new ArrayList<>());
