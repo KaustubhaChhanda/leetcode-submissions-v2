@@ -1,22 +1,23 @@
 class Solution {
     public int[] maxSlidingWindow(int[] nums, int k) {
-        PriorityQueue<Integer> pq = new PriorityQueue<>((a, b) -> nums[b] - nums[a]);
+        Deque<Integer> dq = new ArrayDeque<>();
         int[] ans = new int[nums.length - k + 1];
         int index = 0;
 
-        for (int i = 0; i < nums.length;  i++) {
-            if (i < k - 1) {
-                pq.offer(i);
-                continue;
+        for (int i = 0; i < nums.length; i++) {
+            while (!dq.isEmpty() && dq.peekFirst() <= i - k) {
+                dq.pollFirst();
             }
 
-            pq.offer(i);
-
-            while (!pq.isEmpty() && pq.peek() < i - k + 1) {
-                pq.poll();
+            while (!dq.isEmpty() && nums[dq.peekLast()] < nums[i]) {
+                dq.pollLast();
             }
 
-            ans[index++] = nums[pq.peek()];
+            dq.offerLast(i);
+
+            if (i >= k - 1) {
+                ans[index++] = nums[dq.peekFirst()];
+            }
         }
 
         return ans;
