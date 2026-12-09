@@ -28,7 +28,7 @@ class Solution {
             }
 
             if (arr[i] > target) {
-                continue;
+                break;
             }
 
             list.add(arr[i]);
