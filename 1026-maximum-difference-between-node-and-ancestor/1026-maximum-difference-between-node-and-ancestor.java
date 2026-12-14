@@ -14,7 +14,6 @@
  * }
  */
 class Solution {
-
     int max = 0;
 
     class Pair {
@@ -28,41 +27,38 @@ class Solution {
     }
 
     public int maxAncestorDiff(TreeNode root) {
+        max = 0;
         dfs(root);
         return max;
     }
 
     private Pair dfs(TreeNode root) {
-        if (root.left == null && root.right == null) {
-            return new Pair(root.val, root.val);
+        if (root == null) {
+            return null;
         }
 
-        Pair left = new Pair(root.val, root.val);
+        Pair left = dfs(root.left);
+        Pair right = dfs(root.right);
 
-        if (root.left != null) {
-            left = dfs(root.left);
+        int min = root.val;
+        int maxVal = root.val;
+
+        if (left != null) {
+            max = Math.max(max, Math.abs(root.val - left.min));
+            max = Math.max(max, Math.abs(root.val - left.max));
+
+            min = Math.min(min, left.min);
+            maxVal = Math.max(maxVal, left.max);
         }
 
-        Pair right = new Pair(root.val, root.val);
+        if (right != null) {
+            max = Math.max(max, Math.abs(root.val - right.min));
+            max = Math.max(max, Math.abs(root.val - right.max));
 
-        if (root.right != null) {
-            right = dfs(root.right);
+            min = Math.min(min, right.min);
+            maxVal = Math.max(maxVal, right.max);
         }
 
-        max = Math.max(max, Math.abs(root.val - left.min));
-        max = Math.max(max, Math.abs(root.val - right.min));
-
-        max = Math.max(max, Math.abs(root.val - left.max));
-        max = Math.max(max, Math.abs(root.val - right.max));
-
-        Pair curr = new Pair(
-            Math.min(left.min, right.min),
-            Math.max(left.max, right.max)
-        );
-
-        curr.min = Math.min(curr.min, root.val);
-        curr.max = Math.max(curr.max, root.val);
-
-        return curr;
+        return new Pair(min, maxVal);
     }
 }
