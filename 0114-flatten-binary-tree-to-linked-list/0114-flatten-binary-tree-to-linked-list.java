@@ -14,29 +14,17 @@
  * }
  */
 class Solution {
-    List<TreeNode> list = new ArrayList<>();
+    TreeNode prev = null;
 
     public void flatten(TreeNode root) {
-        getList(root);
-
-        TreeNode dummy = new TreeNode(-1);
-        TreeNode temp = dummy;
-
-        for (TreeNode node : list) {
-            temp.left = null;
-            temp.right = node;
-            temp = temp.right;
-        }
-    }
-
-    private void getList(TreeNode root) {
         if (root == null) {
             return;
         }
 
-        list.add(root);
-
-        getList(root.left);
-        getList(root.right);
+        flatten(root.right);
+        flatten(root.left);
+        root.left = null;
+        root.right = prev;
+        prev = root;
     }
 }
