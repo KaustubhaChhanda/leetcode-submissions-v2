@@ -32,7 +32,11 @@ class Solution {
             for (int i = 0; i < size; i++) {
                 TreeNode node = q.poll();
 
-                list.add(node.val);
+                if (toggle) {
+                    list.addFirst(node.val);
+                } else {
+                    list.add(node.val);
+                }
 
                 if (node.left != null) {
                     q.offer(node.left);
@@ -41,10 +45,6 @@ class Solution {
                 if (node.right != null) {
                     q.offer(node.right);
                 }
-            }
-
-            if (toggle) {
-                Collections.reverse(list);
             }
 
             toggle = !toggle;
