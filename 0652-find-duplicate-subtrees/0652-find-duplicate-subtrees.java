@@ -14,57 +14,31 @@
  * }
  */
 class Solution {
-    Map<String, TreeNode> map;
-    Set<TreeNode> set;
+    Map<String, Integer> map;
+    List<TreeNode> list;
 
     public List<TreeNode> findDuplicateSubtrees(TreeNode root) {
-        map = new HashMap<>();   
-        set = new HashSet<>();
+        map = new HashMap<>();
+        list = new ArrayList<>();
 
-        dfs(root);
+        solve(root);
 
-        List<TreeNode> list = new ArrayList<>();
-
-        for (TreeNode node : set) {
-            list.add(node);
-        }
-
-        return list;
+        return list;    
     }
 
-    private void dfs(TreeNode root) {
+    private String solve(TreeNode root) {
         if (root == null) {
-            return;
+            return "_";
         }
 
-        StringBuilder sb = new StringBuilder();
-        format(root, sb);
+        String s = root.val + "," + solve(root.left) + "," + solve(root.right);
 
-        String s = sb.toString();
-
-        if (map.containsKey(s)) {
-            set.add(map.get(s));
+        if (map.containsKey(s) && map.get(s) == 1) {
+            list.add(root);
         }
 
-        map.putIfAbsent(s, root);
+        map.put(s, map.getOrDefault(s, 0) + 1);
 
-        dfs(root.left);
-        dfs(root.right);
-    }
-
-    private void format(TreeNode root, StringBuilder sb) {
-        if (root == null) {
-            sb.append("#_");
-            return;
-        }
-
-        sb.append(root.val);
-        sb.append("_");
-
-        sb.append("L_");
-        format(root.left, sb);
-
-        sb.append("R_");
-        format(root.right, sb);
+        return s;
     }
 }
