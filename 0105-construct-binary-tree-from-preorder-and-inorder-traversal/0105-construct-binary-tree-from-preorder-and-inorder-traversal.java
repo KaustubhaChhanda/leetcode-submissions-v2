@@ -13,31 +13,32 @@
  *     }
  * }
  */
-
 class Solution {
     int index;
+    Map<Integer, Integer> map;
 
     public TreeNode buildTree(int[] preorder, int[] inorder) {
         index = 0;
-        
-        return build(preorder, inorder, 0, inorder.length - 1);
+        map = new HashMap<>();
+
+        for (int i = 0; i < inorder.length; i++) {
+            map.put(inorder[i], i);
+        }
+
+        return build(preorder, 0, inorder.length - 1);
     }
 
-    private TreeNode build(int[] preorder, int[] inorder, int left, int right) {
+    public TreeNode build(int preorder[], int left, int right) {
         if (left > right) {
             return null;
         }
 
-        TreeNode root = new TreeNode(preorder[index++]);
+        int val = preorder[index++];
+        TreeNode root = new TreeNode(val);
+        int mid = map.get(val);
 
-        int i = left;
-
-        while (i <= right && root.val != inorder[i]) {
-            i++;
-        }
-
-        root.left = build(preorder, inorder, left, i - 1);
-        root.right = build(preorder, inorder, i + 1, right);
+        root.left = build(preorder, left, mid - 1);
+        root.right = build(preorder, mid + 1, right);
 
         return root;
     }
