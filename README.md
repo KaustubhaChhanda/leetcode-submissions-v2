@@ -551,6 +551,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/KaustubhaChhanda/submissions/tree/master/0404-sum-of-left-leaves) |
 | [0427-construct-quad-tree](https://github.com/KaustubhaChhanda/submissions/tree/master/0427-construct-quad-tree) |
 | [0437-path-sum-iii](https://github.com/KaustubhaChhanda/submissions/tree/master/0437-path-sum-iii) |
+| [0450-delete-node-in-a-bst](https://github.com/KaustubhaChhanda/submissions/tree/master/0450-delete-node-in-a-bst) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/KaustubhaChhanda/submissions/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/KaustubhaChhanda/submissions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/KaustubhaChhanda/submissions/tree/master/0572-subtree-of-another-tree) |
@@ -622,6 +623,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/KaustubhaChhanda/submissions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/KaustubhaChhanda/submissions/tree/master/0404-sum-of-left-leaves) |
 | [0437-path-sum-iii](https://github.com/KaustubhaChhanda/submissions/tree/master/0437-path-sum-iii) |
+| [0450-delete-node-in-a-bst](https://github.com/KaustubhaChhanda/submissions/tree/master/0450-delete-node-in-a-bst) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/KaustubhaChhanda/submissions/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/KaustubhaChhanda/submissions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/KaustubhaChhanda/submissions/tree/master/0572-subtree-of-another-tree) |
@@ -850,6 +852,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/KaustubhaChhanda/submissions/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/KaustubhaChhanda/submissions/tree/master/0374-guess-number-higher-or-lower) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/KaustubhaChhanda/submissions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0450-delete-node-in-a-bst](https://github.com/KaustubhaChhanda/submissions/tree/master/0450-delete-node-in-a-bst) |
 | [0456-132-pattern](https://github.com/KaustubhaChhanda/submissions/tree/master/0456-132-pattern) |
 | [0493-reverse-pairs](https://github.com/KaustubhaChhanda/submissions/tree/master/0493-reverse-pairs) |
 | [0528-random-pick-with-weight](https://github.com/KaustubhaChhanda/submissions/tree/master/0528-random-pick-with-weight) |
