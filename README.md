@@ -411,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/KaustubhaChhanda/submissions/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/KaustubhaChhanda/submissions/tree/master/0523-continuous-subarray-sum) |
 | [0528-random-pick-with-weight](https://github.com/KaustubhaChhanda/submissions/tree/master/0528-random-pick-with-weight) |
+| [0593-valid-square](https://github.com/KaustubhaChhanda/submissions/tree/master/0593-valid-square) |
 | [0843-guess-the-word](https://github.com/KaustubhaChhanda/submissions/tree/master/0843-guess-the-word) |
 | [0877-stone-game](https://github.com/KaustubhaChhanda/submissions/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/KaustubhaChhanda/submissions/tree/master/0973-k-closest-points-to-origin) |
@@ -1235,6 +1236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Geometry
 |  |
 | ------- |
+| [0593-valid-square](https://github.com/KaustubhaChhanda/submissions/tree/master/0593-valid-square) |
 | [0973-k-closest-points-to-origin](https://github.com/KaustubhaChhanda/submissions/tree/master/0973-k-closest-points-to-origin) |
 ## K-D Tree
 |  |
