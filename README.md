@@ -325,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/KaustubhaChhanda/submissions/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/KaustubhaChhanda/submissions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/KaustubhaChhanda/submissions/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/KaustubhaChhanda/submissions/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/KaustubhaChhanda/submissions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/KaustubhaChhanda/submissions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KaustubhaChhanda/submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -404,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/KaustubhaChhanda/submissions/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/KaustubhaChhanda/submissions/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/KaustubhaChhanda/submissions/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/KaustubhaChhanda/submissions/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/KaustubhaChhanda/submissions/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/KaustubhaChhanda/submissions/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/KaustubhaChhanda/submissions/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -1199,6 +1201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/KaustubhaChhanda/submissions/tree/master/0062-unique-paths) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/KaustubhaChhanda/submissions/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Cartesian Tree
 |  |
